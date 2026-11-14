@@ -3,59 +3,41 @@
 ![Visitors](https://visitor-badge.laobi.icu/badge?page_id=ana-stanojevic.ana-stanojevic)
 ![GitHub followers](https://img.shields.io/github/followers/ana-stanojevic?style=social)
 
-Building AI systems that turn information into decisions and decisions into action.
+AI Scientist · PhD from EPFL · Zürich
 
-PhD in Machine Learning (EPFL / IBM Research Zürich)
+Combining research with practical AI development.
 
----
+My background is in machine learning research, deep learning, and efficient neural inference, with experience at IBM Research Zürich, Huawei, and Google. My research has led to first-author publications in Nature Communications and Neural Networks, as well as patented methods for neural inference optimization.
 
-# 🚀 Building
-
-## Skaut Careers
-
-Skaut Careers is an AI-native career platform designed to support people throughout their professional lives.
-
-The platform combines decision systems, workflow engines, evaluation frameworks, and human oversight to help people navigate opportunities, applications, learning, career transitions, and long-term professional growth.
-
-It is being developed as a collection of modular AI systems, each solving a specific decision-making problem under real-world constraints.
-
-👉 **Project:** https://github.com/skaut-careers/platform
+My recent work focuses on applied LLM systems, retrieval, and evaluation.
 
 ---
 
-## Current Implementation
+## 🚀 Current project
 
-### Bounded Application Workflow
+### Skaut Careers
 
-The first production module of Skaut Careers.
+An AI project exploring how LLMs can support career-related tasks.
 
-A workflow engine that evaluates opportunities against a user profile and decides whether the system should:
+- Developing an LLM-based application using Python, FastAPI, and LangGraph.
 
-- prepare
-- queue
-- skip
-- escalate
+- Building tests and evaluation workflows to assess system quality and reliability.
 
-The objective is to optimize for expected value rather than activity.
+👉 [Explore the project](https://github.com/skaut-careers/platform)
+
+---
+## Research and technical interests
+
+- Deep learning and efficient neural inference
+
+- Applied LLM systems and retrieval
+
+- Model evaluation and experimental validation
+
+- Translating research ideas into working implementations
 
 ---
 
-# Current Focus
+## 🔗 Links
 
-- AI systems
-- decision engines
-- workflow runtimes
-- agentic architectures
-- evaluation frameworks
-- policy-controlled execution
-- production-grade AI systems
-
----
-
-# 🔗 Links
-
-🌐 https://www.ana-stanojevic.com
-
-💼 https://www.linkedin.com/in/ana-stanojevic1/
-
-📩 contact@ana-stanojevic.com
+[Website](https://www.ana-stanojevic.com) · [Linkedin](https://www.linkedin.com/in/ana-stanojevic1/) · [Email](contact@ana-stanojevic.com)
