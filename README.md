@@ -1,43 +1,26 @@
-# 👋 Hi, I'm Ana Stanojevic
+# Hi, I'm Ana Stanojević
 
-![Visitors](https://visitor-badge.laobi.icu/badge?page_id=ana-stanojevic.ana-stanojevic)
-![GitHub followers](https://img.shields.io/github/followers/ana-stanojevic?style=social)
+**AI Researcher** · PhD EPFL · Zürich
 
-AI Scientist · PhD from EPFL · Zürich
+## Research
 
-Combining research with practical AI development.
+**Now:** what does a small LLM learn when the grader in its RL training has a blind spot? Work in progress.
 
-My background is in machine learning research, deep learning, and efficient neural inference, with experience at IBM Research Zürich, Huawei, and Google. My research has led to first-author publications in Nature Communications and Neural Networks, as well as patented methods for neural inference optimization.
+- [High-performance deep spiking neural networks with 0.3 spikes per neuron](https://doi.org/10.1038/s41467-024-51110-5), Nature Communications, 2024
+- [An exact mapping from ReLU networks to spiking neural networks](https://doi.org/10.1016/j.neunet.2023.09.011), Neural Networks, 2023
+- [Rank what helps: fine-tuning an encoder for shorter RAG context](https://www.ana-stanojevic.com/rag-less-context), article, 2026
+- [All publications on Google Scholar](https://scholar.google.com/citations?user=3DNfrZYAAAAJ)
 
-My recent work focuses on applied LLM systems, retrieval, and evaluation.
+## Engineering: Skaut Careers
 
----
+[Skaut](https://skaut.careers) shows you which skills your field asks for, helps you learn them in small daily steps and plans what comes next. When you want a new job, it tailors your CV and practises the interview with you by voice.
 
-## 🚀 Current project
+- LLM agent with 40 tools, built with LangGraph, FastAPI and Claude, with the app hosted on Azure
+- RAG over saved jobs, voice mock interviews and an MCP server
+- Benchmark of 100+ cases across five professions, used to pick a model for each feature
 
-### Skaut Careers
+The code is in a private repository.
 
-An AI project exploring how LLMs can support career-related tasks.
+## Contact
 
-- Developing an LLM-based application using Python, FastAPI, and LangGraph.
-
-- Building tests and evaluation workflows to assess system quality and reliability.
-
-👉 [Explore the project](https://github.com/skaut-careers/platform)
-
----
-## Research and technical interests
-
-- Deep learning and efficient neural inference
-
-- Applied LLM systems and retrieval
-
-- Model evaluation and experimental validation
-
-- Translating research ideas into working implementations
-
----
-
-## 🔗 Links
-
-[Website](https://www.ana-stanojevic.com) · [Linkedin](https://www.linkedin.com/in/ana-stanojevic1/) · [Email](contact@ana-stanojevic.com)
+[Website](https://www.ana-stanojevic.com) · [LinkedIn](https://www.linkedin.com/in/ana-stanojevic1/) · [Email](mailto:contact@ana-stanojevic.com)
