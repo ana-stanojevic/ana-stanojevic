@@ -2,7 +2,7 @@
 
 **Applied AI Scientist** · PhD EPFL · Zürich
 
-I work on LLMs, agents and efficient deep learning, from research to a live product, [Skaut Careers](https://skaut.careers).
+I work on LLMs, agents and efficient deep learning, from research to a live product.
 
 ## What I'm working on now
 
@@ -36,6 +36,6 @@ The code is in a private repository.
 
 ## Contact
 
-I love turning cool research into better products. If you do too, let's build something together, in Switzerland or remote.
+I love turning cool research into better products. For job and business opportunities, in Switzerland or remote, contact me at [contact@ana-stanojevic.com](mailto:contact@ana-stanojevic.com).
 
-[Website](https://www.ana-stanojevic.com) · [LinkedIn](https://www.linkedin.com/in/ana-stanojevic1/) · [Email](mailto:contact@ana-stanojevic.com)
+[Website](https://www.ana-stanojevic.com) · [LinkedIn](https://www.linkedin.com/in/ana-stanojevic1/) · [Skaut Careers](https://skaut.careers)
