@@ -38,4 +38,4 @@ The code is in a private repository.
 
 I love turning cool research into better products. For job and business opportunities, in Switzerland or remote, contact me at [contact@ana-stanojevic.com](mailto:contact@ana-stanojevic.com).
 
-[Website](https://www.ana-stanojevic.com) · [LinkedIn](https://www.linkedin.com/in/ana-stanojevic1/) · [Google Scholar](https://scholar.google.com/citations?user=3DNfrZYAAAAJ) · [Skaut Careers](https://skaut.careers) · [Email](mailto:contact@ana-stanojevic.com)
+[Website](https://www.ana-stanojevic.com) · [LinkedIn](https://www.linkedin.com/in/ana-stanojevic1/) · [Google Scholar](https://scholar.google.com/citations?user=3DNfrZYAAAAJ) · [Skaut Careers](https://skaut.careers)
