@@ -1,6 +1,8 @@
 # Hi, I'm Ana Stanojević
 
-**AI Researcher** · PhD EPFL · Zürich
+**Applied AI Scientist** · PhD EPFL · Zürich
+
+I work on LLMs, agents and efficient deep learning, from research to a live product, [Skaut Careers](https://skaut.careers).
 
 ## What I'm working on now
 
@@ -22,9 +24,9 @@ My PhD, at EPFL and IBM Research, was about energy-efficient neural networks. At
 
 [All publications on Google Scholar](https://scholar.google.com/citations?user=3DNfrZYAAAAJ)
 
-## Engineering: Skaut Careers
+## Live product: Skaut Careers
 
-[Skaut](https://skaut.careers) shows you which skills your field asks for, helps you learn them in small daily steps and plans what comes next. When you want a new job, it tailors your CV and practises the interview with you by voice.
+**Try it at [skaut.careers](https://skaut.careers).** Skaut shows you which skills your field asks for, helps you learn them in small daily steps and plans what comes next. When you want a new job, it tailors your CV and practises the interview with you by voice.
 
 - LLM agent with 40 tools, built with LangGraph, FastAPI and Claude, with the app hosted on Azure
 - RAG over saved jobs, voice mock interviews and an MCP server
@@ -33,5 +35,7 @@ My PhD, at EPFL and IBM Research, was about energy-efficient neural networks. At
 The code is in a private repository.
 
 ## Contact
+
+I love turning cool research into better products. If you do too, let's build something together, in Switzerland or remote.
 
 [Website](https://www.ana-stanojevic.com) · [LinkedIn](https://www.linkedin.com/in/ana-stanojevic1/) · [Email](mailto:contact@ana-stanojevic.com)
